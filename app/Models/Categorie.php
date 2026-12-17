@@ -8,9 +8,8 @@ use Illuminate\Database\Eloquent\Model;
 class Categorie extends Model
 {
     use HasFactory;
-
+    public $timestamps = true;
     protected $fillable = [
         'libele_categorie',
-        'updated_at'
     ];
 }

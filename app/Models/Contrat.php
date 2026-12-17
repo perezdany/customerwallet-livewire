@@ -29,4 +29,24 @@ class Contrat extends Model
         //return $this->belongsTomany('App\Models\Service');
         return $this->belongsTo(Entreprise::class);
     }
+
+    public function entreprise(): BelongsTo
+    {
+        return $this->belongsTo(Entreprise::class, 'id_entreprise');
+    }
+
+    public function typePrestation(): BelongsTo
+    {
+        return $this->belongsTo(Typeprestation::class, 'id_type_prestation');
+    }
+
+    public function factures(): HasMany
+    {
+        return $this->hasMany(Facture::class, 'id_contrat');
+    }
+
+    public function prestations(): HasMany
+    {
+        return $this->hasMany(Prestation::class, 'id_contrat');
+    }
 }

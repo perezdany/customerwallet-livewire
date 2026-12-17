@@ -49,7 +49,7 @@ class Utilisateur extends Authenticatable
      public function hasDepartement($departement)
      {
          
-        return $this->roles()->where('libele_departement', $departement)->first() !== null;
+        return $this->departements()->where('libele_departement', $departement)->first() !== null;
  
      }
  

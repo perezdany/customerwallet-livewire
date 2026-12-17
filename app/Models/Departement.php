@@ -16,8 +16,8 @@ class Departement extends Model
 
     ];
 
-    public function utilisateurs()
+    public function utilisateurs(): HasMany
     {
-        return $this->hasMany(Utilisateur::class);
+        return $this->hasMany(Utilisateur::class, 'departements_id');
     }
 }

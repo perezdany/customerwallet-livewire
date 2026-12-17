@@ -1,8 +1,8 @@
  <aside class="main-sidebar sidebar-dark-primary elevation-4">
     <!-- Brand Logo -->
     <a href="welcome" class="brand-link">
-       <img src="dist/img/logo-1.jpg" alt="AeneasLogo" class="brand-image img-circle elevation-3" style="opacity: .8">
-      <span class="brand-text font-weight-light">ÆNEAS WEST AFRICA</span>
+       <img src="" alt="Logo" class="brand-image img-circle elevation-3" style="opacity: .8">
+      <span class="brand-text font-weight-light">NOM_ENTREPRISE</span>
     </a>
 
     <!-- Sidebar -->

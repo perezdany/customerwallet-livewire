@@ -203,16 +203,16 @@
                
                 
             }
-            //dd($affected);
+            //dd($affected)include("layouts/components/alerts");
                 
         }*/
             
 
     @endphp
        
-    @include("layouts/components/alerts")
+    
    
-    <!-- Main row -->  
+    <!-- Main row  -->  
 
 @endsection
      

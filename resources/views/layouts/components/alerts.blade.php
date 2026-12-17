@@ -3,6 +3,7 @@
     <div class="row">
         <div class="col-md-8">
             @if($count_non_reglee != 0)
+           
             <div class="card">
                 <div class="card-header border-transparent">
                     <h3 class="card-title">Attention! Ces factures ne sont pas réglées</h3>
@@ -123,8 +124,10 @@
 @can("admin")
     <div class="row">
         <div class="col-md-8">
+             
             <!-- TABLE: LATEST ORDERS LES FACTURES QUI N'ONT PAS ETE REGLEES ET LADATE EST DEPASS2E-->
             @if($count_non_reglee != 0)
+           
             <div class="card">
                 <div class="card-header border-transparent">
                     <h3 class="card-title">Attention! Ces factures ne sont pas réglées</h3>
@@ -236,6 +239,8 @@
               </div>
               <!-- /.card-footer -->
             </div>
+            @else
+                
             @endif
         
             

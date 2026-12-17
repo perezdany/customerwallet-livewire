@@ -705,7 +705,7 @@ class FactureController extends Controller
             ->get(['factures.*', 'contrats.titre_contrat', 'contrats.date_solde',
             'contrats.montant', 'contrats.reste_a_payer', 
              'typeprestations.libele',  'entreprises.nom_entreprise']);
-
+        
         return $get;
     }
 

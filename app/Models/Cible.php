@@ -11,7 +11,16 @@ class Cible extends Model
 
     public $timestamps = true;
     
-    protected $fillable = [
-        'nom', 'adresse', 'id_pays', 'contact', 'updated_at', 'created_by' 
+   protected $fillable = [
+        'nom',
+        'adresse',
+        'id_pays',
+        'contact',
+        'created_by',
     ];
+
+    public function pays(): BelongsTo
+    {
+        return $this->belongsTo(Pays::class, 'id_pays');
+    }
 }
